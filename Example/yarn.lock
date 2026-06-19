@@ -4701,7 +4701,7 @@ react-is@^16.8.1, react-is@^16.8.3, react-is@^16.8.4:
   integrity sha512-aUk3bHfZ2bRSVFFbbeVS4i+lNPZr3/WM5jT2J5omUVV1zzcs1nAaf3l51ctA5FFvCRbhrH0bdAsRRQddFJZPtA==
 
 "react-native-twilio-video-webrtc@file:..":
-  version "3.2.0"
+  version "3.2.1"
   dependencies:
     prop-types "^15.5.10"
 
